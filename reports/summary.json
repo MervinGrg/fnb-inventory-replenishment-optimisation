@@ -1,0 +1,11 @@
+{
+  "sales_rows": 21918,
+  "product_count": 30,
+  "date_start": "2024-01-01",
+  "date_end": "2025-12-31",
+  "total_revenue_hkd": 11115501.77,
+  "total_units_sold": 199368,
+  "low_stock_skus": 4,
+  "recommended_total_order_units": 3900,
+  "data_disclosure": "All product, sales and inventory records are synthetic."
+}

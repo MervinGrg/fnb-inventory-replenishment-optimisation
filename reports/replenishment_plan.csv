@@ -1,0 +1,31 @@
+sku,product_name,category,supplier_id,avg_daily_demand,demand_std_daily,lead_time_days,min_order_qty,safety_stock_units,reorder_point_units,on_hand_units,open_po_units,inventory_position_units,target_stock_units,recommended_order_qty,reorder_flag
+SKU-019,Focaccia,Bakery,SUP-03,17.741,5.048,10,24,27,204,158,0,158,577,432,True
+SKU-011,Alfredo,Sauces,SUP-03,6.532,2.663,12,48,16,94,57,12,69,231,192,True
+SKU-003,Fusilli,Pasta,SUP-03,5.869,2.544,11,24,14,79,62,12,74,202,144,True
+SKU-007,Tomato Basil,Sauces,SUP-07,3.897,1.997,11,24,11,54,31,0,31,136,120,True
+SKU-026,Cola,Beverages,SUP-02,12.543,3.996,3,48,12,50,93,0,93,313,240,False
+SKU-006,Farfalle,Pasta,SUP-06,10.409,3.68,7,12,17,89,115,0,115,308,204,False
+SKU-023,Baguette,Bakery,SUP-07,14.295,4.401,9,24,22,151,292,0,292,451,168,False
+SKU-024,Sourdough,Bakery,SUP-08,15.633,4.433,8,12,21,146,291,24,315,475,168,False
+SKU-002,Penne,Pasta,SUP-02,6.026,2.742,11,48,16,82,62,24,86,208,144,False
+SKU-010,Carbonara,Sauces,SUP-02,9.205,3.239,9,12,17,99,136,24,160,293,144,False
+SKU-013,Mozzarella,Dairy,SUP-05,7.881,3.039,6,48,13,60,91,12,103,226,144,False
+SKU-025,Sparkling Water,Beverages,SUP-01,11.293,3.746,12,48,22,157,253,0,253,395,144,False
+SKU-030,Iced Tea,Beverages,SUP-06,8.488,3.281,8,48,16,84,156,0,156,262,144,False
+SKU-016,Butter,Dairy,SUP-08,13.999,4.461,8,6,21,133,296,0,296,427,132,False
+SKU-005,Rigatoni,Pasta,SUP-05,5.999,2.738,3,24,8,26,42,0,42,152,120,False
+SKU-017,Ricotta,Dairy,SUP-01,10.19,3.529,6,24,15,76,186,0,186,290,120,False
+SKU-001,Spaghetti,Pasta,SUP-01,12.324,3.783,6,12,16,90,246,0,246,349,108,False
+SKU-015,Cream,Dairy,SUP-07,6.596,2.633,6,6,11,51,57,24,81,189,108,False
+SKU-027,Orange Juice,Beverages,SUP-03,8.912,3.412,12,12,20,127,200,12,212,314,108,False
+SKU-029,Coffee,Beverages,SUP-05,13.368,4.211,12,12,25,185,369,0,369,466,108,False
+SKU-004,Linguine,Pasta,SUP-04,4.936,2.315,10,48,13,62,65,24,89,166,96,False
+SKU-020,Pizza Base,Bakery,SUP-04,10.869,3.833,2,48,9,31,206,0,206,259,96,False
+SKU-022,Garlic Bread,Bakery,SUP-06,6.274,2.721,6,48,11,49,108,0,108,181,96,False
+SKU-008,Arrabbiata,Sauces,SUP-08,4.197,2.146,11,6,12,58,51,12,63,147,84,False
+SKU-009,Pesto,Sauces,SUP-01,8.479,3.248,3,6,10,35,132,0,132,213,84,False
+SKU-014,Parmesan,Dairy,SUP-06,4.785,2.355,6,12,10,39,52,24,76,139,72,False
+SKU-018,Cheddar,Dairy,SUP-02,6.107,2.568,10,12,14,75,151,0,151,203,60,False
+SKU-021,Ciabatta,Bakery,SUP-05,5.525,2.484,9,12,13,63,123,0,123,179,60,False
+SKU-012,Mushroom,Sauces,SUP-04,8.438,3.253,7,48,15,74,221,0,221,251,48,False
+SKU-028,Lemon Tea,Beverages,SUP-04,11.922,3.712,2,6,9,33,273,0,273,283,12,False
